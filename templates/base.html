@@ -25,6 +25,7 @@
     <nav class="links" aria-label="Main">
       <a href="{{ url_for('home') }}" class="{{ 'active' if page == 'predict' }}">Predict</a>
       <a href="{{ url_for('insights_page') }}" class="{{ 'active' if page == 'insights' }}">Insights</a>
+      <a href="{{ url_for('notebook_page') }}" class="{{ 'active' if page == 'notebook' }}">Notebook</a>
       <a href="{{ url_for('about_page') }}" class="{{ 'active' if page == 'about' }}">How it works</a>
     </nav>
     <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle light / dark theme" title="Toggle theme">

@@ -230,6 +230,10 @@ input.invalid { border-color: var(--bad); box-shadow: 0 0 0 3px color-mix(in srg
 .plain b { color: var(--text); }
 .code { background: var(--input); border: 1px solid var(--line); border-radius: 12px; padding: 1rem; overflow-x: auto; font-size: .82rem; color: var(--text); margin: 0; }
 
+/* ===================== Notebook ===================== */
+.notebook-embed { padding: 1rem clamp(1rem, 4vw, 2.5rem) 3rem; }
+.notebook-embed iframe { display: block; width: 100%; max-width: 950px; height: 800px; margin: 0 auto; border: 0; }
+
 /* ===================== Footer ===================== */
 .foot { border-top: 1px solid var(--line); padding: 1.5rem clamp(1rem, 4vw, 2.5rem); font-size: .85rem; display: grid; gap: .3rem; text-align: center; color: var(--muted); }
 

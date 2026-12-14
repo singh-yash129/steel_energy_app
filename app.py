@@ -7,6 +7,7 @@ app.py  -  Steel Plant Energy Predictor (Flask website + JSON API)
 Pages:  /          predictor (forms)
         /insights  interactive dashboard of the plant's 2018 patterns
         /about     how the models work, honest accuracy numbers
+        /notebook  embedded Kaggle analysis notebook
 """
 from __future__ import annotations
 
@@ -177,6 +178,11 @@ def insights_page():
 @app.get("/about")
 def about_page():
     return render_template("about.html", page="about", meta=B["meta"])
+
+
+@app.get("/notebook")
+def notebook_page():
+    return render_template("notebook.html", page="notebook", meta=B["meta"])
 
 
 # --------------------------------------------------------------------------- API

@@ -60,6 +60,7 @@ Choose **Run All**. On Kaggle, upload the notebook and add the dataset as an inp
 | **Meter readings → kWh** | Date/time, lagging and leading reactive energy (kVarh), lagging and leading power factor (%), optional price | Estimated kWh, load type with probabilities, CO₂, power-factor health, estimated kVAr of compensation to reach 95%, physics cross-check |
 | **Batch CSV** | A CSV (≤ 5,000 rows) | Predictions for every row, summary, chart, downloadable CSV |
 | **Insights** | – | Interactive dashboard of the plant's year: hourly profiles, heat-map, load types, monthly CO₂, power factor, load-duration curve, model accuracy |
+| **Notebook** | – | Embedded Kaggle analysis and forecasting notebook |
 | **How it works** | – | Model scorecard, how to read results, limitations, API examples |
 
 Helper buttons: **Fill typical values** (suggests history for the chosen time) and **Try a real example** (loads a real reading from Oct–Dec and shows how close the prediction was).
@@ -87,7 +88,7 @@ steel_energy_app/
 ├── train_models.py         Trains models, writes models/ and data/*.json
 ├── data/Steel_industry_data.csv
 ├── models/                 *.joblib models + metadata.json (scores, error ranges)
-├── templates/              base, index (predict), insights, about
+├── templates/              base, index (predict), insights, notebook, about
 ├── static/                 css/style.css, js/{common,predict,insights}.js, js/chart.umd.js
 ├── notebook/               enhanced notebook (+ outputs/figures/*.png, CSV results)
 ├── requirements.txt        website dependencies
